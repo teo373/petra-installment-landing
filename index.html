@@ -133,7 +133,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3vw,40px);line-
 .term + .term{padding-left:40px}
 .term:last-child{border-right:0}
 .terms .confirm-tag{color:var(--gold);background:rgba(217,170,110,.1)}
-.term-val{font-family:var(--serif);font-weight:300;font-size:clamp(30px,3vw,42px);white-space:nowrap;line-height:1.1;color:var(--gold);margin-bottom:12px}
+.term-val{font-family:var(--serif);font-weight:300;font-size:clamp(30px,3vw,42px);line-height:1.1;color:var(--gold);margin-bottom:12px}
 .term-val .ph{color:var(--gold);background:rgba(217,170,110,.12)}
 .term p{color:rgba(255,255,255,.8);font-size:15px}
 .terms-note{margin-top:54px;font-family:var(--serif);color:rgba(255,255,255,.7);font-size:15px}
@@ -214,6 +214,7 @@ summary .plus::after{transform:translate(-50%,-50%) rotate(90deg);transition:tra
 details[open] summary .plus{background:var(--gold);border-color:var(--gold)}
 details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
 .faq-a{padding:0 60px 28px 0;color:rgba(3,19,50,.78)}
+.faq-list{list-style:disc;margin:12px 0 0 20px;display:flex;flex-direction:column;gap:6px}
 
 /* contact */
 .contact{position:relative;color:var(--white);overflow:hidden}
@@ -378,10 +379,10 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
   <div class="wrap" style="position:relative;z-index:2;width:100%">
     <div class="hero-content">
       <span class="eyebrow">შიდა განვადება · იპოთეკა · ბათუმი</span>
-      <h1><span class="h1-line">მშენებარე აპარტამენტები</span> განვადებით ბათუმში</h1>
-      <p class="hero-sub">შიდა განვადება Petra Sea Resort-ში, გადახდის გრაფიკით, რომელიც თქვენს ბიუჯეტს ერგება.</p>
+      <h1><span class="h1-line">მშენებარე აპარტამენტები</span> განვადებით</h1>
+      <p class="hero-sub">შეიძინეთ უძრავი ქონება Petra Sea Resort-ში. ისარგებლეთ შიდა განვადებით და თავად შეარჩიეთ გადახდის გრაფიკი.</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-gold">მიიღეთ პირადი კონსულტაცია</a>
+        <a href="#contact" class="btn btn-gold">გაიარეთ კონსულტაცია</a>
         <a href="tel:+995577251251" class="btn btn-line">+995 577 25 12 51</a>
       </div>
     </div>
@@ -392,8 +393,8 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
 <!-- INTRO -->
 <section>
   <div class="wrap intro-grid reveal">
-    <h2>შეძენა, რომელიც თქვენს ბიუჯეტს ერგება</h2>
-    <p class="lead">პეტრა ჯგუფი მშენებარე ბინებს ბათუმში განვადებით და საქართველოს საკურორტო ზონებში იმავე პრინციპით გთავაზობთ, რომლითაც კურორტებს ვქმნით: თითოეულ დეტალზე ზრუნვით. აპარტამენტის შეძენა შესაძლებელია შიდა განვადებით, იპოთეკით, კომბინირებული სქემით ან ერთიანი გადახდით. გადახდის გრაფიკს თითოეულ მყიდველთან ერთად ვადგენთ.</p>
+    <h2>თქვენი აპარტამენტი, თქვენი გრაფიკით</h2>
+    <p class="lead">პეტრა ჯგუფი მშენებარე ბინებს განვადებით საქართველოს სხვადასხვა საკურორტო ზონაში გთავაზობთ. აქ ყიდვის პროცესსაც ისე ვგეგმავთ, როგორც მშენებლობას: თითოეული დეტალის გათვალისწინებით. აპარტამენტის შეძენა შესაძლებელია შიდა განვადებით, იპოთეკური სესხით, კომბინირებული სქემით ან ერთიანი გადახდით. გადახდის გრაფიკს კი თითოეულ მყიდველთან ერთად ვადგენთ.</p>
   </div>
 </section>
 
@@ -408,22 +409,22 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       <article class="fmt featured">
         <span class="fmt-num">01</span>
         <h3>შიდა განვადება</h3>
-        <p>პირდაპირი შეთანხმება დეველოპერთან, ბანკის ჩართულობის გარეშე. აპარტამენტის ღირებულებას ეტაპობრივად ფარავთ, მშენებლობის პარალელურად, თქვენთვის მოსახერხებელი გრაფიკით.</p>
+        <p>პირდაპირი შეთანხმება დეველოპერთან, ბანკის ჩართულობის გარეშე. აპარტამენტის ღირებულებას ეტაპობრივად, მშენებლობის პარალელურად, წინასწარ შეთანხმებული გრაფიკით იხდით.</p>
       </article>
       <article class="fmt">
         <span class="fmt-num">02</span>
         <h3>იპოთეკა</h3>
-        <p>აპარტამენტის შეძენა საქართველოს ბანკისა და თიბისი ბანკის დაფინანსებით, მათთვის, ვისაც ინვესტიციის ხანგრძლივ ვადაზე გადანაწილება ურჩევნია.</p>
+        <p>აპარტამენტის შეძენა პარტნიორი ბანკის დაფინანსებით. იდეალურია, თუ მთლიანი ღირებულების ხანგრძლივ ვადაზე გადანაწილებას ამჯობინებთ.</p>
       </article>
       <article class="fmt">
         <span class="fmt-num">03</span>
         <h3>კომბინირებული სქემა</h3>
-        <p>პირველადი შენატანი, შიდა განვადება და დარჩენილი თანხის დაფარვა აპარტამენტის ჩაბარებისას ან იპოთეკით. ეს ფორმატი მოქნილობასა და პროგნოზირებადობას აერთიანებს.</p>
+        <p>პირველადი შენატანი, შიდა განვადება და დარჩენილი თანხის დაფარვა აპარტამენტის ჩაბარებისას ან იპოთეკური სესხით. გადახდის ეტაპები წინასწარ განისაზღვრება.</p>
       </article>
       <article class="fmt">
         <span class="fmt-num">04</span>
         <h3>ერთიანი გადახდა</h3>
-        <p>შეძენის უმოკლესი გზა, მათთვის, ვისაც სურს, პროცესი ერთ ეტაპად დაასრულოს.</p>
+        <p>აპარტამენტის ღირებულების სრულად დაფარვა შეძენისთანავე. მოსახერხებელი არჩევანი მათთვის, ვისაც თანხის ერთიანად გადახდა სურს.</p>
       </article>
     </div>
   </div>
@@ -433,16 +434,16 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
 <section class="terms">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2>შიდა განვადების ძირითადი პირობები</h2>
+      <h2>შიდა განვადების პირობები</h2>
     </div>
     <div class="terms-grid reveal">
       <div class="term">
-        <div class="term-val">20%</div>
+        <div class="term-val">20%-დან</div>
         <p>პირველადი შენატანი</p>
       </div>
       <div class="term">
-        <div class="term-val">32 თვემდე</div>
-        <p>განვადების ვადა</p>
+        <div class="term-val">მშენებლობის დასრულებამდე</div>
+        <p>განვადების მაქსიმალური ვადა</p>
       </div>
       <div class="term">
         <div class="term-val">ინდივიდუალური</div>
@@ -463,14 +464,9 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       <div class="project-img" style="background-image:url('https://petragroup.ge/storage/361/petra-resort-home-hero_result.webp');background-position:30% 80%"></div>
       <div class="project-body">
         <img class="project-logo" src="https://petragroup.ge/storage/SV7gpYTyL90lsZVkyx0kRoGsBcL3eu-metaTG9nby1QZXRyYS5zdmc=-.svg" alt="Petra Sea Resort">
-        <h3>ზღვა, მთა და სუბტროპიკული ტყე ერთ სივრცეში</h3>
-        <p>20 ჰექტრიანი საკურორტო კომპლექსი ციხისძირში, ბათუმიდან 20 კმ-ში, სადაც ზღვა, მთა და სუბტროპიკული ტყე ერთ სივრცეშია. კომპლექსს Valor Hospitality Partners მართავს, საერთაშორისო სტანდარტით.</p>
-        <div class="facts">
-          <div><b>20 ჰა</b>ტერიტორია</div>
-          <div><b>ციხისძირი</b>ლოკაცია</div>
-          <div><b>Valor</b>მმართველი</div>
-        </div>
-        <a class="text-cta" href="https://petragroup.ge/ka/petra">იხილეთ პროექტი დეტალურად<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <h3>ოთხსეზონიანი კურორტი შავი ზღვის სანაპიროზე</h3>
+        <p>20 ჰექტარზე გაშლილი საკურორტო კომპლექსი ციხისძირში, ბათუმიდან 20 კმ-ში. კომპლექსს საერთაშორისო სტანდარტით Valor Hospitality Partners მართავს.</p>
+        <a class="text-cta" href="https://petragroup.ge/ka/petra/apartments">დაათვალიერეთ Petra Sea Resort-ის მშენებარე აპარტამენტები<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </article>
 
@@ -479,11 +475,11 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       <div class="project-body">
         <img class="project-logo" src="https://petragroup.ge/storage/XaGINOdfkxxQ1xgzpnOsOQ0ukZa2a9-metacHVsbG1hbi1sb2dvICgxKS5zdmc=-.svg" alt="Pullman Living Batumi">
         <h3>Pullman Living Batumi</h3>
-        <p>Accor-ის ბრენდული რეზიდენციები Petra Sea Resort-ის შემადგენლობაში, ზღვის სანაპიროზე. რეზიდენციები ბარდება Turn Key მდგომარეობაში, Accor-ის სტანდარტით.</p>
+        <p>Accor-ის ბრენდული რეზიდენციები Petra Sea Resort-ის შემადგენლობაში, ზღვის სანაპიროზე. Pullman Living Batumi-ს რეზიდენციები მფლობელებს Turn Key მდგომარეობაში, Accor-ის სტანდარტების შესაბამისად ბარდება.</p>
         <div class="facts">
-          <div><b>Turn Key</b>ჩაბარება</div>
-          <div><b>Accor</b>სტანდარტი</div>
-          <div><b>2030</b>დეკემბერი</div>
+          <div><b>Turn Key</b>სრულად მოწყობილი რეზიდენცია</div>
+          <div><b>Accor</b>საერთაშორისო სასტუმრო ბრენდი</div>
+          <div><b>2030 წლის დეკემბერი</b>ჩაბარების ვადა</div>
         </div>
         <a class="text-cta" href="https://petragroup.ge/ka/pullman">იხილეთ Pullman Living Batumi დეტალურად<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
@@ -527,24 +523,27 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
     </aside>
     <div class="reveal">
       <details open>
-        <summary>შესაძლებელია თუ არა პეტრა ჯგუფის პროექტებში აპარტამენტის შეძენა შიდა განვადებით?<span class="plus"></span></summary>
-        <div class="faq-a">დიახ. შიდა განვადებისას თანხას პირდაპირ დეველოპერს უხდით, შეთანხმებული გრაფიკით, ბანკის ჩართულობის გარეშე.</div>
+        <summary>შესაძლებელია თუ არა პეტრა ჯგუფის პროექტებში აპარტამენტის შიდა განვადებით შეძენა?<span class="plus"></span></summary>
+        <div class="faq-a">დიახ. შიდა განვადების არჩევისას თანხას უშუალოდ დეველოპერს უხდით, წინასწარ შეთანხმებული გრაფიკის მიხედვით. ამ შემთხვევაში ბანკის ჩართულობა საჭირო არ არის.</div>
       </details>
       <details>
-        <summary>რა ვადით შეიძლება პეტრა ჯგუფის აპარტამენტების განვადებით შეძენა?<span class="plus"></span></summary>
-        <div class="faq-a">ვადა ინდივიდუალურად განისაზღვრება, პროექტის, ბლოკისა და აპარტამენტის ჩაბარების ვადის მიხედვით. განვადების მაქსიმალური ვადა 32 თვეა.</div>
+        <summary>რა ვადით არის შესაძლებელი პეტრა ჯგუფის პროექტებში აპარტამენტების შიდა განვადებით შეძენა?<span class="plus"></span></summary>
+        <div class="faq-a">განვადების ვადა ინდივიდუალურად განისაზღვრება და დამოკიდებულია პროექტზე, ბლოკსა და აპარტამენტის ჩაბარების თარიღზე.</div>
       </details>
       <details>
-        <summary>რამდენია პირველადი შენატანი პეტრა ჯგუფის პროექტებში?<span class="plus"></span></summary>
-        <div class="faq-a">პირველადი შენატანი 20%-ია. დარჩენილ თანხას შეთანხმებული გრაფიკით ფარავთ.</div>
+        <summary>შესაძლებელია თუ არა პეტრა ჯგუფის პროექტებში აპარტამენტის იპოთეკური სესხით შეძენა?<span class="plus"></span></summary>
+        <div class="faq-a">დიახ, შეგიძლიათ ისარგებლოთ პარტნიორი ბანკის დაფინანსებით.</div>
       </details>
       <details>
-        <summary>შესაძლებელია თუ არა პეტრა ჯგუფის აპარტამენტების შეძენა იპოთეკით?<span class="plus"></span></summary>
-        <div class="faq-a">დიახ, საქართველოს ბანკისა და თიბისი ბანკის საიპოთეკო პროგრამებით.</div>
-      </details>
-      <details>
-        <summary>როდის სრულდება Petra Sea Resort-ის მშენებლობა?<span class="plus"></span></summary>
-        <div class="faq-a">მშენებლობა ეტაპობრივად სრულდება: C ბლოკი 2027 წლის ივნისში, B ბლოკი 2027 წლის დეკემბერში, A, D და K ბლოკები 2028 წლის დეკემბერში, Pullman Living Batumi კი 2030 წლის დეკემბერში.</div>
+        <summary>როდის დასრულდება Petra Sea Resort-ის მშენებლობა?<span class="plus"></span></summary>
+        <div class="faq-a">Petra Sea Resort-ის მშენებლობა ეტაპობრივად დასრულდება. თითოეული ბლოკის ჩაბარების ვადებია:
+          <ul class="faq-list">
+            <li>C ბლოკი: 2027 წლის დეკემბერი;</li>
+            <li>B ბლოკი: 2027 წლის დეკემბერი;</li>
+            <li>A, D და K ბლოკები: 2028 წლის დეკემბერი;</li>
+            <li>Pullman Living Batumi: 2030 წლის დეკემბერი.</li>
+          </ul>
+        </div>
       </details>
     </div>
   </div>
