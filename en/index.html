@@ -160,6 +160,20 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3vw,40px);line-
 .inline-link:hover{color:var(--navy)}
 .project-logo{height:46px;width:auto;margin-bottom:26px;filter:brightness(0) saturate(100%) invert(8%) sepia(37%) saturate(4000%) hue-rotate(210deg)}
 
+.text-cta{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:8px;font-family:var(--sans);font-weight:500;font-size:15px;color:var(--navy);padding-bottom:6px;border-bottom:1px solid var(--gold);transition:color .25s,gap .25s}
+.text-cta svg{width:18px;height:18px;color:var(--gold-dark)}
+.text-cta:hover{color:var(--brown);gap:14px}
+
+/* partners */
+.partners{background:var(--white)}
+.sec-sub{max-width:440px;font-size:15px}
+.partner-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--sand)}
+.partner{padding:40px 36px 44px 0}
+.partner + .partner{padding-left:36px;border-left:1px solid var(--sand)}
+.partner-role{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:20px}
+.partner-name{font-family:var(--serif);font-weight:300;font-size:clamp(26px,2.4vw,32px);line-height:1.2;margin-bottom:18px}
+.partner p{font-size:15px;color:rgba(3,19,50,.75)}
+
 /* mortgage + compare */
 .compare-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
 .mortgage-card{background:var(--white);padding:46px 42px;border-top:3px solid var(--gold)}
@@ -261,6 +275,9 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
   .project-img{min-height:320px}
   .project-body{padding:44px 32px}
   .terms-grid{grid-template-columns:1fr}
+  .partner-grid{grid-template-columns:1fr}
+  .partner,.partner + .partner{padding:32px 0;border-left:0}
+  .partner + .partner{border-top:1px solid var(--sand)}
   .term,.term + .term{padding:26px 0;border-right:0;border-bottom:1px solid rgba(255,255,255,.18)}
   .term:last-child{border-bottom:0}
   .footer-grid{grid-template-columns:1fr 1fr}
@@ -394,7 +411,7 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       <article class="fmt">
         <span class="fmt-num">02</span>
         <h3>Mortgage</h3>
-        <p>Financing through <span class="ph">[partner bank]</span>, for buyers who prefer to spread the investment over a longer term.</p>
+        <p>Financing through Bank of Georgia or TBC Bank, for buyers who prefer to spread the investment over a longer term.</p>
       </article>
       <article class="fmt">
         <span class="fmt-num">03</span>
@@ -414,18 +431,15 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
 <section class="terms">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div>
-        <span class="confirm-tag">Shown only once confirmed by the client</span>
-        <h2>Installment Plan Key Terms</h2>
-      </div>
+      <h2>Installment Plan Key Terms</h2>
     </div>
     <div class="terms-grid reveal">
       <div class="term">
-        <div class="term-val">From <span class="ph">[X]%</span></div>
+        <div class="term-val">20%</div>
         <p>Down payment</p>
       </div>
       <div class="term">
-        <div class="term-val">Up to <span class="ph">[X]</span> months</div>
+        <div class="term-val">Up to 32 months</div>
         <p>Plan term</p>
       </div>
       <div class="term">
@@ -437,25 +451,8 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
   </div>
 </section>
 
-<!-- SCHEDULE -->
-<section>
-  <div class="wrap sched-grid">
-    <div class="sched-img reveal" role="img" aria-label="Petra Sea Resort"></div>
-    <div class="reveal">
-      <h2>How Your Payment Schedule Is Set</h2>
-      <p class="muted" style="margin-top:20px">Every in-house plan is tailored. During your consultation, you agree the following with our sales team:</p>
-      <ul class="check-list">
-        <li><span>01</span>Your down payment</li>
-        <li><span>02</span>Payment term and frequency</li>
-        <li><span>03</span>How the schedule aligns with handover</li>
-      </ul>
-      <a href="#contact" class="btn btn-gold">Plan My Schedule</a>
-    </div>
-  </div>
-</section>
-
 <!-- PROJECTS -->
-<section id="projects" style="padding-top:0">
+<section id="projects">
   <div class="wrap">
     <div class="sec-head reveal">
       <h2>Off-Plan Apartments at Petra Sea Resort with an Installment Plan</h2>
@@ -472,7 +469,7 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
           <div><b>Tsikhisdziri</b>Location</div>
           <div><b>Valor</b>Operator</div>
         </div>
-        <p>Browse the <a class="inline-link" href="https://petragroup.ge/en/petra/apartments">off-plan apartments</a> at Petra Sea Resort and choose yours.</p>
+        <a class="text-cta" href="https://petragroup.ge/en/petra">Explore the Project<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </article>
 
@@ -481,59 +478,42 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       <div class="project-body">
         <img class="project-logo" src="https://petragroup.ge/storage/XaGINOdfkxxQ1xgzpnOsOQ0ukZa2a9-metacHVsbG1hbi1sb2dvICgxKS5zdmc=-.svg" alt="Pullman Living Batumi">
         <h3>Pullman Living Batumi</h3>
-        <p>Accor-branded residences within Petra Sea Resort, right on the waterfront. <a class="inline-link" href="https://petragroup.ge/en/pullman">Pullman Living Batumi residences</a> are delivered turnkey to Accor standards.</p>
+        <p>Accor-branded residences within Petra Sea Resort, right on the waterfront. Residences are delivered turnkey to Accor standards.</p>
         <div class="facts">
           <div><b>Turnkey</b>Handover</div>
           <div><b>Accor</b>Standard</div>
           <div><b>Dec 2030</b>Completion</div>
         </div>
         <p>The in-house installment plan also covers Pullman apartments <span class="ph">[subject to client confirmation]</span>.</p>
+        <a class="text-cta" href="https://petragroup.ge/en/pullman">Explore Pullman Living Batumi<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </article>
   </div>
 </section>
 
-<!-- MORTGAGE + COMPARE -->
-<section id="compare" style="padding-top:20px">
-  <div class="wrap compare-wrap">
-    <div class="mortgage-card reveal">
-      <h2>Buying with a Mortgage</h2>
-      <p>Apartments can be purchased through the <span class="ph">[partner bank]</span> mortgage program. Mortgages currently apply to <span class="ph">[blocks/projects]</span>.</p>
-      <a href="#contact" class="btn btn-gold">Get Mortgage Details</a>
-    </div>
-    <div class="reveal">
-      <h2 class="compare-title">Installment Plan or Mortgage?</h2>
-      <div class="table-scroll">
-        <table>
-          <thead>
-            <tr><th></th><th>In-House Installment Plan</th><th>Mortgage</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Bank involvement</td><td>Not required</td><td>Required</td></tr>
-            <tr><td>Credit check</td><td>Not required</td><td>At the bank's discretion</td></tr>
-            <tr><td>Paperwork</td><td>Minimal</td><td>As required by the bank</td></tr>
-            <tr><td>Schedule flexibility</td><td>Tailored</td><td>Bank terms</td></tr>
-            <tr><td>Decision time</td><td>Fast</td><td>Subject to bank review</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- STEPS -->
-<section class="steps">
+<!-- PARTNERS -->
+<section class="partners" id="partners">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2>How to Buy</h2>
+      <h2>Global Partners</h2>
+      <p class="muted sec-sub">International hospitality brands run service and operations at Petra Sea Resort.</p>
     </div>
-    <div class="steps-grid reveal">
-      <div class="step"><div class="step-dot">1</div><h3>Choose</h3><p>Explore the projects and pick your apartment.</p></div>
-      <div class="step"><div class="step-dot">2</div><h3>Private Consultation</h3><p>Our sales team walks you through the project and the purchase terms.</p></div>
-      <div class="step"><div class="step-dot">3</div><h3>Payment Schedule</h3><p>Together we set your down payment and payment dates.</p></div>
-      <div class="step"><div class="step-dot">4</div><h3>Reservation and Contract</h3></div>
-      <div class="step"><div class="step-dot">5</div><h3>Down Payment</h3></div>
-      <div class="step"><div class="step-dot">6</div><h3>Scheduled Payments</h3></div>
+    <div class="partner-grid reveal">
+      <article class="partner">
+        <span class="partner-role">Brand</span>
+        <h3 class="partner-name">Accor</h3>
+        <p>The hotel group behind Pullman and Swissôtel. Pullman Living Batumi owners join Accor's loyalty program, which spans more than 5,500 hotels and resorts.</p>
+      </article>
+      <article class="partner">
+        <span class="partner-role">Management</span>
+        <h3 class="partner-name">Valor Hospitality Partners</h3>
+        <p>The international management company running the entire resort, rental service included. Its portfolio spans hotels and resorts in the US, the UK and Europe. Petra Group marks Valor's first venture in Georgia.</p>
+      </article>
+      <article class="partner">
+        <span class="partner-role">Dining</span>
+        <h3 class="partner-name">MayaBay</h3>
+        <p>A Maya Collection brand with venues in Monaco, Dubai and Porto Montenegro. At Petra Sea Resort, MayaBay Beach Club will sit next to the Pullman Hotel &amp; Residences.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -553,15 +533,15 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       </details>
       <details>
         <summary>How long can a Petra Group installment plan run?<span class="plus"></span></summary>
-        <div class="faq-a">The term is set individually, based on the project, the block and the apartment's handover date. <span class="ph">[If confirmed: the maximum term is X months.]</span></div>
+        <div class="faq-a">The term is set individually, based on the project, the block and the apartment's handover date. The maximum term is 32 months.</div>
       </details>
       <details>
-        <summary>How is the down payment set for Petra Group apartments?<span class="plus"></span></summary>
-        <div class="faq-a">The down payment depends on your budget and the apartment you choose. <span class="ph">[If confirmed: the minimum down payment is X%.]</span></div>
+        <summary>What is the down payment for Petra Group apartments?<span class="plus"></span></summary>
+        <div class="faq-a">The down payment is 20%. You pay the balance on an agreed schedule.</div>
       </details>
       <details>
         <summary>Can I buy a Petra Group apartment with a mortgage?<span class="plus"></span></summary>
-        <div class="faq-a">Yes, through the <span class="ph">[partner bank]</span> mortgage program. Mortgages currently apply to <span class="ph">[blocks/projects]</span>.</div>
+        <div class="faq-a">Yes, through the mortgage programs of Bank of Georgia and TBC Bank. Mortgages currently apply to <span class="ph">[blocks/projects]</span>.</div>
       </details>
       <details>
         <summary>When will Petra Sea Resort be completed?<span class="plus"></span></summary>
@@ -627,7 +607,7 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       </div>
       <div>
         <h4>Buying</h4>
-        <ul><li><a href="#formats">Payment options</a></li><li><a href="#compare">Installment plan or mortgage</a></li><li><a href="#faq">FAQ</a></li></ul>
+        <ul><li><a href="#formats">Payment options</a></li><li><a href="#partners">Partners</a></li><li><a href="#faq">FAQ</a></li></ul>
       </div>
       <div>
         <h4>Contact</h4>

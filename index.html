@@ -160,6 +160,20 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3vw,40px);line-
 .inline-link:hover{color:var(--navy)}
 .project-logo{height:46px;width:auto;margin-bottom:26px;filter:brightness(0) saturate(100%) invert(8%) sepia(37%) saturate(4000%) hue-rotate(210deg)}
 
+.text-cta{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:8px;font-family:var(--sans);font-weight:500;font-size:15px;color:var(--navy);padding-bottom:6px;border-bottom:1px solid var(--gold);transition:color .25s,gap .25s}
+.text-cta svg{width:18px;height:18px;color:var(--gold-dark)}
+.text-cta:hover{color:var(--brown);gap:14px}
+
+/* partners */
+.partners{background:var(--white)}
+.sec-sub{max-width:440px;font-size:15px}
+.partner-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--sand)}
+.partner{padding:40px 36px 44px 0}
+.partner + .partner{padding-left:36px;border-left:1px solid var(--sand)}
+.partner-role{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:20px}
+.partner-name{font-family:var(--serif);font-weight:300;font-size:clamp(26px,2.4vw,32px);line-height:1.2;margin-bottom:18px}
+.partner p{font-size:15px;color:rgba(3,19,50,.75)}
+
 /* mortgage + compare */
 .compare-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
 .mortgage-card{background:var(--white);padding:46px 42px;border-top:3px solid var(--gold)}
@@ -261,6 +275,9 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
   .project-img{min-height:320px}
   .project-body{padding:44px 32px}
   .terms-grid{grid-template-columns:1fr}
+  .partner-grid{grid-template-columns:1fr}
+  .partner,.partner + .partner{padding:32px 0;border-left:0}
+  .partner + .partner{border-top:1px solid var(--sand)}
   .term,.term + .term{padding:26px 0;border-right:0;border-bottom:1px solid rgba(255,255,255,.18)}
   .term:last-child{border-bottom:0}
   .footer-grid{grid-template-columns:1fr 1fr}
@@ -391,7 +408,7 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       <article class="fmt">
         <span class="fmt-num">02</span>
         <h3>იპოთეკა</h3>
-        <p>აპარტამენტის შეძენა <span class="ph">[პარტნიორი ბანკის]</span> დაფინანსებით, მათთვის, ვისაც ინვესტიციის ხანგრძლივ ვადაზე გადანაწილება ურჩევნია.</p>
+        <p>აპარტამენტის შეძენა საქართველოს ბანკისა და თიბისი ბანკის დაფინანსებით, მათთვის, ვისაც ინვესტიციის ხანგრძლივ ვადაზე გადანაწილება ურჩევნია.</p>
       </article>
       <article class="fmt">
         <span class="fmt-num">03</span>
@@ -411,18 +428,15 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
 <section class="terms">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div>
-        <span class="confirm-tag">ჩანს მხოლოდ კლიენტის დადასტურების შემთხვევაში</span>
-        <h2>შიდა განვადების ძირითადი პირობები</h2>
-      </div>
+      <h2>შიდა განვადების ძირითადი პირობები</h2>
     </div>
     <div class="terms-grid reveal">
       <div class="term">
-        <div class="term-val"><span class="ph">[X]%</span>-დან</div>
+        <div class="term-val">20%</div>
         <p>პირველადი შენატანი</p>
       </div>
       <div class="term">
-        <div class="term-val"><span class="ph">[X]</span> თვემდე</div>
+        <div class="term-val">32 თვემდე</div>
         <p>განვადების ვადა</p>
       </div>
       <div class="term">
@@ -434,25 +448,8 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
   </div>
 </section>
 
-<!-- SCHEDULE -->
-<section>
-  <div class="wrap sched-grid">
-    <div class="sched-img reveal" role="img" aria-label="Petra Sea Resort"></div>
-    <div class="reveal">
-      <h2>როგორ დგება გადახდის გრაფიკი</h2>
-      <p class="muted" style="margin-top:20px">შიდა განვადების პირობები ინდივიდუალურად დგება. კონსულტაციაზე გაყიდვების გუნდთან ერთად შეათანხმებთ:</p>
-      <ul class="check-list">
-        <li><span>01</span>პირველადი შენატანის ოდენობას</li>
-        <li><span>02</span>გადახდის ვადასა და სიხშირეს</li>
-        <li><span>03</span>გრაფიკის შესაბამისობას აპარტამენტის ჩაბარების ვადასთან</li>
-      </ul>
-      <a href="#contact" class="btn btn-gold">გრაფიკის შედგენა</a>
-    </div>
-  </div>
-</section>
-
 <!-- PROJECTS -->
-<section id="projects" style="padding-top:0">
+<section id="projects">
   <div class="wrap">
     <div class="sec-head reveal">
       <h2>Petra Sea Resort-ის მშენებარე აპარტამენტები განვადებით</h2>
@@ -469,7 +466,7 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
           <div><b>ციხისძირი</b>ლოკაცია</div>
           <div><b>Valor</b>მმართველი</div>
         </div>
-        <p>გაეცანით <a class="inline-link" href="https://petragroup.ge/ka/petra/apartments">მშენებარე აპარტამენტებს</a> Petra Sea Resort-ში და შეარჩიეთ თქვენთვის სასურველი.</p>
+        <a class="text-cta" href="https://petragroup.ge/ka/petra">იხილეთ პროექტი დეტალურად<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </article>
 
@@ -478,59 +475,42 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       <div class="project-body">
         <img class="project-logo" src="https://petragroup.ge/storage/XaGINOdfkxxQ1xgzpnOsOQ0ukZa2a9-metacHVsbG1hbi1sb2dvICgxKS5zdmc=-.svg" alt="Pullman Living Batumi">
         <h3>Pullman Living Batumi</h3>
-        <p>Accor-ის ბრენდული რეზიდენციები Petra Sea Resort-ის შემადგენლობაში, ზღვის სანაპიროზე. <a class="inline-link" href="https://petragroup.ge/ka/pullman">Pullman Living Batumi-ს რეზიდენციები</a> ბარდება Turn Key მდგომარეობაში, Accor-ის სტანდარტით.</p>
+        <p>Accor-ის ბრენდული რეზიდენციები Petra Sea Resort-ის შემადგენლობაში, ზღვის სანაპიროზე. რეზიდენციები ბარდება Turn Key მდგომარეობაში, Accor-ის სტანდარტით.</p>
         <div class="facts">
           <div><b>Turn Key</b>ჩაბარება</div>
           <div><b>Accor</b>სტანდარტი</div>
           <div><b>2030</b>დეკემბერი</div>
         </div>
         <p>შიდა განვადება ვრცელდება Pullman-ის აპარტამენტებზეც <span class="ph">[კლიენტის დადასტურებით]</span>.</p>
+        <a class="text-cta" href="https://petragroup.ge/ka/pullman">იხილეთ Pullman Living Batumi დეტალურად<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </article>
   </div>
 </section>
 
-<!-- MORTGAGE + COMPARE -->
-<section id="compare" style="padding-top:20px">
-  <div class="wrap compare-wrap">
-    <div class="mortgage-card reveal">
-      <h2>აპარტამენტის შეძენა იპოთეკით</h2>
-      <p>აპარტამენტის შეძენა შესაძლებელია <span class="ph">[პარტნიორი ბანკის]</span> საიპოთეკო პროგრამით. იპოთეკა ამ ეტაპზე <span class="ph">[ბლოკებზე/პროექტებზე]</span> ვრცელდება.</p>
-      <a href="#contact" class="btn btn-gold">დეტალების მოთხოვნა</a>
-    </div>
-    <div class="reveal">
-      <h2 class="compare-title">შიდა განვადება თუ იპოთეკა</h2>
-      <div class="table-scroll">
-        <table>
-          <thead>
-            <tr><th></th><th>შიდა განვადება</th><th>იპოთეკა</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>ბანკის ჩართულობა</td><td>არ არის საჭირო</td><td>საჭიროა</td></tr>
-            <tr><td>საკრედიტო შემოწმება</td><td>არ არის საჭირო</td><td>ბანკის მოთხოვნით</td></tr>
-            <tr><td>დოკუმენტაცია</td><td>მინიმალური</td><td>ბანკის მოთხოვნით</td></tr>
-            <tr><td>გრაფიკის მოქნილობა</td><td>ინდივიდუალური</td><td>ბანკის პირობებით</td></tr>
-            <tr><td>გადაწყვეტილების დრო</td><td>სწრაფი</td><td>ბანკის განხილვის ვადით</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- STEPS -->
-<section class="steps">
+<!-- PARTNERS -->
+<section class="partners" id="partners">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2>შეძენის ეტაპები</h2>
+      <h2>საერთაშორისო პარტნიორები</h2>
+      <p class="muted sec-sub">Petra Sea Resort-ის სერვისსა და მართვაზე სტუმარმასპინძლობის საერთაშორისო ბრენდები მუშაობენ.</p>
     </div>
-    <div class="steps-grid reveal">
-      <div class="step"><div class="step-dot">1</div><h3>შერჩევა</h3><p>გაეცანით პროექტებს და შეარჩიეთ აპარტამენტი.</p></div>
-      <div class="step"><div class="step-dot">2</div><h3>პირადი კონსულტაცია</h3><p>გაყიდვების გუნდი დეტალურად გაგაცნობთ პროექტს და შეძენის პირობებს.</p></div>
-      <div class="step"><div class="step-dot">3</div><h3>გადახდის გრაფიკი</h3><p>ერთად განვსაზღვრავთ პირველად შენატანს და გადახდის ვადებს.</p></div>
-      <div class="step"><div class="step-dot">4</div><h3>ჯავშანი და ხელშეკრულება</h3></div>
-      <div class="step"><div class="step-dot">5</div><h3>პირველადი შენატანი</h3></div>
-      <div class="step"><div class="step-dot">6</div><h3>გადახდა შეთანხმებული გრაფიკით</h3></div>
+    <div class="partner-grid reveal">
+      <article class="partner">
+        <span class="partner-role">ბრენდი</span>
+        <h3 class="partner-name">Accor</h3>
+        <p>სასტუმრო ჯგუფი, რომელსაც Pullman-ი და Swissôtel-ი ეკუთვნის. Pullman Living Batumi-ს მესაკუთრეები Accor-ის ლოიალობის პროგრამაში ჩაერთვებიან, რომელიც 5,500-ზე მეტ სასტუმროსა და კურორტს მოიცავს.</p>
+      </article>
+      <article class="partner">
+        <span class="partner-role">მართვა</span>
+        <h3 class="partner-name">Valor Hospitality Partners</h3>
+        <p>საერთაშორისო მენეჯმენტ კომპანია, რომელიც მთელ კურორტს მართავს, გაქირავების სერვისის ჩათვლით. მის პორტფოლიოშია სასტუმროები და კურორტები აშშ-ში, დიდ ბრიტანეთსა და ევროპაში. საქართველოში Valor-ი პირველად პეტრა ჯგუფთან ერთად შემოვიდა.</p>
+      </article>
+      <article class="partner">
+        <span class="partner-role">გასტრონომია</span>
+        <h3 class="partner-name">MayaBay</h3>
+        <p>Maya Collection-ის ბრენდი, რომელიც მონაკოში, დუბაისა და პორტო-მონტენეგროშია წარმოდგენილი. Petra Sea Resort-ში MayaBay Beach Club-ი Pullman Hotel &amp; Residences-ის მიმდებარედ განთავსდება.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -550,15 +530,15 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       </details>
       <details>
         <summary>რა ვადით შეიძლება პეტრა ჯგუფის აპარტამენტების განვადებით შეძენა?<span class="plus"></span></summary>
-        <div class="faq-a">ვადა ინდივიდუალურად განისაზღვრება, პროექტის, ბლოკისა და აპარტამენტის ჩაბარების ვადის მიხედვით. <span class="ph">[თუ დადასტურდება: მაქსიმალური ვადაა X თვე.]</span></div>
+        <div class="faq-a">ვადა ინდივიდუალურად განისაზღვრება, პროექტის, ბლოკისა და აპარტამენტის ჩაბარების ვადის მიხედვით. განვადების მაქსიმალური ვადა 32 თვეა.</div>
       </details>
       <details>
-        <summary>როგორ განისაზღვრება პირველადი შენატანი პეტრა ჯგუფის პროექტებში?<span class="plus"></span></summary>
-        <div class="faq-a">პირველადი შენატანი თქვენს ბიუჯეტსა და არჩეულ აპარტამენტზეა დამოკიდებული. <span class="ph">[თუ დადასტურდება: მინიმალური შენატანია X%.]</span></div>
+        <summary>რამდენია პირველადი შენატანი პეტრა ჯგუფის პროექტებში?<span class="plus"></span></summary>
+        <div class="faq-a">პირველადი შენატანი 20%-ია. დარჩენილ თანხას შეთანხმებული გრაფიკით ფარავთ.</div>
       </details>
       <details>
         <summary>შესაძლებელია თუ არა პეტრა ჯგუფის აპარტამენტების შეძენა იპოთეკით?<span class="plus"></span></summary>
-        <div class="faq-a">დიახ, <span class="ph">[პარტნიორი ბანკის]</span> საიპოთეკო პროგრამით. იპოთეკა ამ ეტაპზე <span class="ph">[ბლოკებზე/პროექტებზე]</span> ვრცელდება.</div>
+        <div class="faq-a">დიახ, საქართველოს ბანკისა და თიბისი ბანკის საიპოთეკო პროგრამებით. იპოთეკა ამ ეტაპზე <span class="ph">[ბლოკებზე/პროექტებზე]</span> ვრცელდება.</div>
       </details>
       <details>
         <summary>როდის სრულდება Petra Sea Resort-ის მშენებლობა?<span class="plus"></span></summary>
@@ -624,7 +604,7 @@ details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
       </div>
       <div>
         <h4>შეძენა</h4>
-        <ul><li><a href="#formats">გადახდის ფორმატები</a></li><li><a href="#compare">განვადება თუ იპოთეკა</a></li><li><a href="#faq">კითხვები</a></li></ul>
+        <ul><li><a href="#formats">გადახდის ფორმატები</a></li><li><a href="#partners">პარტნიორები</a></li><li><a href="#faq">კითხვები</a></li></ul>
       </div>
       <div>
         <h4>კონტაქტი</h4>
